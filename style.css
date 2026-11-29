@@ -257,3 +257,6 @@ p{margin:0}
 /* Case Analysis: the scenario shown above its questions */
 .case{margin:26px 0 12px;padding:14px 18px;border:2px solid var(--bd);border-left:8px solid var(--yel);border-radius:10px;background:var(--card);box-shadow:3px 3px 0 var(--sh);line-height:1.55}
 .case b{display:block;margin-bottom:4px;font-family:var(--px);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+textarea.txt{display:block;min-height:150px;resize:vertical;line-height:1.5}
+.fb .rub{margin:8px 0 0;padding-left:20px;font-weight:600}
+.fb .rub li{margin:2px 0}

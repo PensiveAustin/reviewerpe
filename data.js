@@ -205,9 +205,7 @@ parts:[
 {c:"<b>Case 3: The Cousin's Company</b>A student IT team is choosing a hosting vendor for the class website. You are on the team, and your cousin owns one of the vendors being considered.",q:"What is this situation?",o:["A conflict of interest","A software license issue","A phishing attempt","A privacy breach"],a:0},
 {q:"What should you do first?",o:["Keep it secret to avoid drama","Vote quietly for your cousin","Disclose it so others can assess the situation","Wait until someone accuses you"],a:2},
 {q:"What can further protect the decision?",o:["Making the choice alone and quickly","Deleting the comparison notes","Asking your cousin to decide","Independent review"],a:3},
-{c:"<b>Case 4: One Login for Everyone</b>A group shares one login to a class tool so anyone can submit. Later, a member downloads software for the project and forwards a viral message about it without checking if it is true.",q:"What is the main risk of the shared login?",o:["It improves privacy","It makes policies unnecessary","It speeds up license checks","It weakens accountability"],a:3},
-{q:"Before using the downloaded software, what should the group check?",o:["Assume it is free for any use","Share the installer with everyone first","Its license terms","Whether anyone else downloaded it"],a:2},
-{q:"Which responsible practice was skipped with the viral message?",o:["Acknowledging other people's contributions","Verifying information before forwarding it","Keeping credentials shared","Reporting unexpected access"],a:1}]}]}
+{kind:"para",id:"case4",pts:4,c:"<b>Case 4: One Login for Everyone</b>A group shares one login to a class tool so anyone can submit. Later, a member downloads software for the project and forwards a viral message about it without checking if it is true.",q:"In a short paragraph (3 to 6 sentences), explain what is wrong in this case and what the group should do. Use ideas from the lecture. <span class=\"hint\">Worth 4 points, checked by AI.</span>"}]}]}
 ];
 /* ---- QUIZ ROUNDS (archive folders) ----
 Each archived quiz is filed in a folder named "<SUBJECT> QUIZ <round>". A quiz with no round field is round 1,
