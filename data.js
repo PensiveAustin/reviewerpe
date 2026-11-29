@@ -1,7 +1,8 @@
 const SUBJECTS=[
 {id:"pathfit",name:"PathFit",full:"Physical Education",sub:"Fitness concepts, movement, and training principles",badge:"PF"},
 {id:"ensci",name:"Ensci",full:"Environmental Science",sub:"Quizzes and reviewers for Environmental Science",badge:"ES"},
-{id:"purcom",name:"PURCOM",full:"Purposive Communication",sub:"Communication process, models, forms, 7 Cs, and ethics",badge:"PC"}
+{id:"purcom",name:"PURCOM",full:"Purposive Communication",sub:"Communication process, models, forms, 7 Cs, and ethics",badge:"PC"},
+{id:"intech",name:"INTECH",full:"Social and Professional Issues",sub:"Ethics for IT workers and users, professional responsibility, privacy, and conflicts of interest",badge:"IN"}
 ];
 const QUIZZES=[
 {id:"pe1",subject:"pathfit",pdf:"reviewers/PE_Reviewer_Lesson_1.pdf",title:"Physical Activity, Exercise & Physical Fitness",sub:"Definitions, health-related and skill-related fitness components",
@@ -165,7 +166,48 @@ parts:[
 {q:"The 7 Cs of communication.",a:[["clear"],["correct"],["complete"],["concrete"],["concise"],["courteous"],["coherent","considered"]]},
 {q:"The 3 fundamentals of ethical communication.",a:[["responsible thinking"],["decision making"],["development of communication and communities","development of communication and community"]]},
 {q:"6 qualities your messages should have to be courteous.",a:[["friendly"],["professional"],["considerate"],["respectful"],["open"],["honest"]]},
-{q:"Two things communication ethics looks at: the balance between speaking and listening, and the degree of ____ and ____.",a:[["criticism"],["praise"]]}]}]}];
+{q:"Two things communication ethics looks at: the balance between speaking and listening, and the degree of ____ and ____.",a:[["criticism"],["praise"]]}]}]},
+{id:"intech1",subject:"intech",pdf:"reviewers/INTECH1200_Week3_Reviewer.pdf",files:[{n:"Reviewer 1: Study Guide",k:"PDF",f:"reviewers/INTECH1200_Week3_Reviewer.pdf"},{n:"Reviewer 2: Lecture Slides (Week 3) (sent by sir)",k:"PPTX",f:"reviewers/INTECH1200_Week3_Lecture_Slides.pptx"}],title:"Week 3: Ethics for IT Workers and IT Users",sub:"IT workers vs users, professionalism, codes of ethics, responsibilities, privacy, conflicts of interest, and reporting concerns",
+parts:[
+{t:"mcq",name:"Multiple Choice",ins:"Choose the best answer.",items:[
+{q:"IT workers are the people who ____.",o:["Only use systems to finish their tasks","Develop, operate, maintain, or support systems","Only write the school's policies","Only approve software licenses"],a:1},
+{q:"A student fixes a friend's laptop and also uses it for schoolwork. Which idea from the lecture does this show?",o:["IT workers and IT users never overlap","Only IT workers have responsibilities","One person can occupy both roles","Users do not need to follow policies"],a:2},
+{q:"You can open a classmate's private folder without a password while repairing the laptop. Which principle applies?",o:["Anything you can open is yours to view","Access should serve an authorized purpose","Skipping the password makes it allowed","Private files may be shared if they are interesting"],a:1},
+{q:"Which is NOT part of professionalism in everyday work?",o:["Honest claims about skills and results","Careful work within your competence","Hiding mistakes to protect the team's image","Accountability when something goes wrong"],a:2},
+{q:"A professional code of ethics ____.",o:["Replaces laws and organizational policies","Applies only after wrongdoing is proven","Removes the need for discussion","Works alongside laws and organizational policies"],a:3},
+{q:"Which is a responsibility to users and clients?",o:["Hide limitations so clients stay confident","Begin work before getting authorization","Explain capabilities and limitations honestly","Share entrusted information with anyone who asks"],a:2},
+{q:"Which is a responsibility to colleagues?",o:["Take credit for shared work","Give accurate credit for contributions","Keep mistakes private even if the team is affected","Withhold information needed for safe work"],a:1},
+{q:"Which statement correctly separates privacy from confidentiality?",o:["Privacy is about how information about people is handled; confidentiality is about protecting entrusted information","Privacy is about protecting entrusted information; confidentiality is about how information about people is handled","They mean exactly the same thing","Both apply only to passwords"],a:0},
+{q:"A conflict of interest ____.",o:["Exists only after wrongdoing happens","Never needs to be disclosed","Is solved by hiding it","May exist before any wrongdoing occurs"],a:3},
+{q:"Which set of practices makes ethical action easier?",o:["Tight deadlines and peer pressure","Unclear reporting routes","Clear policies, training, and access controls","Shared credentials"],a:2},
+{q:"A supervisor says, \"Mark it passed. We need to launch,\" but the bug hides submissions. Which response is defensible?",o:["Mark it passed to meet the launch","Keep the test result accurate and explain the impact and uncertainty","Quietly delete the bug report","Say nothing and hope it is fine"],a:1},
+{q:"Shared credentials can ____.",o:["Strengthen accountability","Replace the acceptable use policy","Improve license compliance","Weaken accountability"],a:3},
+{q:"Before using software or assets, you should check ____.",o:["Their license terms","Their file size","Who else downloaded them","Nothing, if they are free to download"],a:0}]},
+{t:"match",name:"Matching Type",ins:"Match each term to its meaning. Pick the letter.",items:[
+["IT workers","Develop, operate, maintain, or support systems."],
+["IT users","Use systems to complete tasks."],
+["Professional code of ethics","Expresses shared professional responsibilities and guides reasoning when choices are difficult."],
+["Privacy","Concerns how information about people is handled."],
+["Confidentiality","Concerns protecting information entrusted to you."],
+["Conflict of interest","A personal interest that can influence professional judgment."],
+["Acceptable use policy","Defines the permitted uses of systems."],
+["Independent review","Can protect a decision when a conflict of interest may exist."]]},
+{t:"id",name:"Identification",ins:"Type the term being described.",items:[
+{q:"Allows others to assess a conflict of interest.",a:["disclosure"]},
+{q:"Shared credentials can weaken this.",a:["accountability"]},
+{q:"Account access should follow assigned ____.",a:["roles"]},
+{q:"In the pressure case, you should keep the test result ____.",a:["accurate"]},
+{q:"Report mistakes and ____ activity promptly.",a:["suspicious"]},
+{q:"Check ____ before sharing private content.",a:["permission"]},
+{q:"Verify information before ____ it.",a:["forwarding"]},
+{q:"The professional organization whose 2018 Code of Ethics and Professional Conduct is cited in the references (type the acronym).",a:["acm","association for computing machinery"]}]},
+{t:"enum",name:"Enumeration",ins:"List all items. Order does not matter.",items:[
+{q:"The 4 questions in the \"reasons behind a decision\" recall.",a:[["facts"],["stakeholders"],["principles"],["options"]]},
+{q:"The 4 parts of the exit ticket.",a:[["worker"],["user"],["context"],["action"]]},
+{q:"3 pressures that affect ethical behavior.",a:[["deadlines","deadline"],["incentives","incentive"],["peer pressure"]]},
+{q:"2 things a professional code works alongside.",a:[["laws","law"],["organizational policies","organization policies","policies"]]},
+{q:"The 4 points of professionalism in everyday work (one word each).",a:[["honesty","honest","honest claims"],["competence","careful work"],["respect","respect for affected people"],["accountability"]]}]}]}
+];
 /* ---- QUIZ ROUNDS (archive folders) ----
 Each archived quiz is filed in a folder named "<SUBJECT> QUIZ <round>". A quiz with no round field is round 1,
 so everything so far lives in PATHFIT QUIZ 1 / ENSCI QUIZ 1 / PURCOM QUIZ 1. For the next batch of quizzes,

@@ -70,6 +70,8 @@ p{margin:0}
 .sj.ensci{background:var(--yel);color:var(--yel-ink)}
 .sj.purcom{background:#0E8F7E;color:#fff}
 .sj.purcom .badge{background:var(--yel);color:var(--yel-ink)}
+.sj.intech{background:#C2410C;color:#fff}
+.sj.intech .badge{background:var(--yel);color:var(--yel-ink)}
 .sj:nth-child(3):last-child{grid-column:1/-1;min-height:220px}
 .sj:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 var(--sh)}
 .sj:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--sh)}
@@ -226,6 +228,7 @@ p{margin:0}
  filter:drop-shadow(6px 6px 0 var(--sh));transition:transform .1s,filter .1s}
 .fd.ensci{--fc:var(--yel);--fk:var(--yel-ink)}
 .fd.purcom{--fc:#0E8F7E;--fk:#fff}
+.fd.intech{--fc:#C2410C;--fk:#fff}
 .fd:hover{transform:translate(-2px,-2px);filter:drop-shadow(8px 8px 0 var(--sh))}
 .fd:active{transform:translate(3px,3px);filter:drop-shadow(2px 2px 0 var(--sh))}
 .fd .tab{position:absolute;z-index:2;top:0;left:0;width:44%;max-width:150px;height:36px;border:2px solid var(--bd);border-bottom:0;border-radius:12px 12px 0 0;background:var(--fc)}
