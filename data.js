@@ -167,7 +167,7 @@ parts:[
 {q:"The 3 fundamentals of ethical communication.",a:[["responsible thinking"],["decision making"],["development of communication and communities","development of communication and community"]]},
 {q:"6 qualities your messages should have to be courteous.",a:[["friendly"],["professional"],["considerate"],["respectful"],["open"],["honest"]]},
 {q:"Two things communication ethics looks at: the balance between speaking and listening, and the degree of ____ and ____.",a:[["criticism"],["praise"]]}]}]},
-{id:"intech1",subject:"intech",pdf:"reviewers/INTECH1200_Week3_Reviewer.pdf",files:[{n:"Reviewer 1: Study Guide",k:"PDF",f:"reviewers/INTECH1200_Week3_Reviewer.pdf"},{n:"Reviewer 2: Lecture Slides (Week 3) (sent by sir)",k:"PPTX",f:"reviewers/INTECH1200_Week3_Lecture_Slides.pptx"}],title:"Week 3: Ethics for IT Workers and IT Users",sub:"IT workers vs users, professionalism, codes of ethics, responsibilities, privacy, conflicts of interest, and reporting concerns",
+{id:"intech1",subject:"intech",pdf:"reviewers/INTECH1200_Week3_Reviewer.pdf",files:[{n:"Study Guide",k:"PDF",f:"reviewers/INTECH1200_Week3_Reviewer.pdf"},{n:"Lecture Slides (sent by sir)",k:"PPTX",f:"reviewers/INTECH1200_Week3_Lecture_Slides.pptx"}],title:"Week 3: Ethics for IT Workers and IT Users",sub:"IT workers vs users, professionalism, codes of ethics, responsibilities, privacy, conflicts of interest, and reporting concerns",
 parts:[
 {t:"mcq",name:"Multiple Choice",ins:"Choose the best answer.",items:[
 {q:"IT workers are the people who ____.",o:["Only use systems to finish their tasks","Develop, operate, maintain, or support systems","Only write the school's policies","Only approve software licenses"],a:1},
