@@ -253,3 +253,7 @@ p{margin:0}
 @media(max-width:420px){.tg{width:38px;height:38px}.tg svg{width:20px}}
 .barin>:nth-last-child(2){margin-left:auto}
 .barin>.tg{margin-left:12px}
+
+/* Case Analysis: the scenario shown above its questions */
+.case{margin:26px 0 12px;padding:14px 18px;border:2px solid var(--bd);border-left:8px solid var(--yel);border-radius:10px;background:var(--card);box-shadow:3px 3px 0 var(--sh);line-height:1.55}
+.case b{display:block;margin-bottom:4px;font-family:var(--px);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
